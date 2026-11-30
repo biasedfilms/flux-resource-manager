@@ -10,9 +10,11 @@ A read-only terminal monitor for macOS and Linux. CPU, memory, disk, and network
 
 ## Install
 
-Run these commands from this checkout with stable Rust 1.95 or newer.
+Clone the repository and install with stable Rust 1.95 or newer.
 
 ```sh
+git clone https://github.com/biasedfilms/flux-resource-manager.git
+cd flux-resource-manager
 cargo install --path . --locked
 flux
 ```

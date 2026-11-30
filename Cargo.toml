@@ -7,6 +7,7 @@ authors = ["Mikael Kalesaran"]
 description = "System monitoring, simplified. Created by Mikael Kalesaran."
 license = "MIT"
 readme = "README.md"
+repository = "https://github.com/biasedfilms/flux-resource-manager"
 keywords = ["monitor", "tui", "system", "terminal"]
 categories = ["command-line-utilities"]
 
