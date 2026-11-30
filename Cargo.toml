@@ -1,0 +1,19 @@
+[package]
+name = "flux"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+authors = ["Mikael Kalesaran"]
+description = "System monitoring, simplified. Created by Mikael Kalesaran."
+license = "MIT"
+readme = "README.md"
+keywords = ["monitor", "tui", "system", "terminal"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+clap = { version = "4.6", features = ["derive"] }
+crossterm = "0.29"
+ratatui = { version = "0.30.2", default-features = false, features = ["crossterm"] }
+signal-hook = { version = "0.3", default-features = false }
+sysinfo = { version = "0.40.4", default-features = false, features = ["system", "disk", "network"] }
+unicode-width = "0.2"
