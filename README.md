@@ -1,35 +1,12 @@
 # Flux
 
-*System monitoring, simplified.*
-
-A read-only terminal monitor for macOS and Linux. CPU, memory, disk, and network readouts sit above a searchable process list.
+Flux is a read-only system monitor written in Rust. CPU, memory, storage and network activity sit above a searchable list of processes. Press / to narrow the list by name or PID, then p to pause the readings while you compare them.
 
 ![Flux showing live CPU, memory, storage, network, and process data in Catppuccin Mocha](docs/flux-mocha.png)
 
-*Live capture on Apple Silicon. Hostname anonymized.*
+The display refreshes once a second by default. The screenshot uses [Catppuccin Mocha](https://catppuccin.com/palette/).
 
-## Install
-
-Clone the repository and install with stable Rust 1.95 or newer.
-
-```sh
-git clone https://github.com/biasedfilms/flux-resource-manager.git
-cd flux-resource-manager
-cargo install --path . --locked
-flux
-```
-
-Use `cargo run --release --locked` to run from the checkout. The `flux` name on the registry belongs to an InfluxDB client. [crates.io entry](https://crates.io/crates/flux)
-
-## Use
-
-```sh
-flux --refresh 500
-flux --sort memory
-flux --theme mono --ascii
-```
-
-Flux refreshes once a second by default and uses Catppuccin Mocha. See `flux --help` for all flags. [Catppuccin palette](https://catppuccin.com/palette/)
+## Keyboard shortcuts
 
 | Key | Action |
 | --- | --- |
